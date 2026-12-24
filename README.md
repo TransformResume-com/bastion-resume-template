@@ -10,6 +10,14 @@
 
 A one-page A4 resume for software, cloud and DevOps engineers. A dark full-height sidebar holds contact details, skills grouped by kind with plain-text levels, certifications and languages, while the white main column carries the name, profile, experience, projects and education. One sans typeface, a single amber accent, no photo, and it stays readable in black and white.
 
+## Who this is for
+
+A one-page A4 resume for software, cloud and DevOps engineers.
+
+## Keywords
+
+Bastion resume template, Bastion resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
